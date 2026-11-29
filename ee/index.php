@@ -976,8 +976,8 @@
 
                     <div class="row g-0 align-items-stretch">
 
-                       
-                        <!-- <div class="col-lg-6 order-1 order-lg-2">
+
+                        <div class="col-lg-6 order-1 order-lg-2">
 
                             <div class="video-panel">
 
@@ -996,8 +996,8 @@
 
                                 <div class="ratio ratio-16x9 video-frame">
 
-                                    <iframe
-                                        src="https://www.youtube-nocookie.com/embed/yRgSFguROO0"
+                                    <iframe 
+                                        src="https://www.youtube-nocookie.com/embed/KywUt5QbJXc"
                                         title="COEA Electrical Engineering Program Overview"
                                         loading="eager"
                                         allow="encrypted-media; picture-in-picture; fullscreen"
@@ -1018,10 +1018,10 @@
 
                             </div>
 
-                        </div> -->
+                        </div>
 
                         <!-- Introduction: placed on the left on desktop -->
-                        <div class="col-lg-10 order-2 order-lg-1">
+                        <div class="col-lg-6 order-2 order-lg-1">
 
                             <div class="intro-panel">
 
@@ -1253,7 +1253,7 @@
                         <p>
                             The Bachelor of Science in Electrical Engineering (BSEE) program of
                             Cagayan State University was established in 1988 at the Carig Campus
-                             to address the growing demand for qualified electrical engineering professionals in Cagayan Valley (Region II). The program aims to produce competent and globally competitive graduates equipped with the knowledge and skills to support the region's development in power generation and distribution, infrastructure, industrial automation, and renewable energy. Through quality instruction, research, and extension, it contributes to technological advancement, industrial growth, and sustainable regional development.
+                            to address the growing demand for qualified electrical engineering professionals in Cagayan Valley (Region II). The program aims to produce competent and globally competitive graduates equipped with the knowledge and skills to support the region's development in power generation and distribution, infrastructure, industrial automation, and renewable energy. Through quality instruction, research, and extension, it contributes to technological advancement, industrial growth, and sustainable regional development.
                         </p>
 
                     </div>
@@ -1287,10 +1287,10 @@
                             </h3>
 
                             <p>
-                                The department has consistently produced graduates who perform well in the licensure examinations, with reported passing rates above the national average. 
-                                This reflects the program's commitment to academic excellence and the effectiveness of its curriculum and instruction. 
-                               Based on its performance, the department was adjudged Top 4 and Top 6 performing school for the years 2024 and 2026 respectively.
-                               The department has also received commendations for producing licensure examination topnotchers.</p>
+                                The department has consistently produced graduates who perform well in the licensure examinations, with reported passing rates above the national average.
+                                This reflects the program's commitment to academic excellence and the effectiveness of its curriculum and instruction.
+                                Based on its performance, the department was adjudged Top 4 and Top 6 performing school for the years 2024 and 2026 respectively.
+                                The department has also received commendations for producing licensure examination topnotchers.</p>
 
                         </article>
 
